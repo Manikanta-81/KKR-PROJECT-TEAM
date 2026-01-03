@@ -1,0 +1,106 @@
+.program-overview {
+  padding: 80px 20px;
+  background: white;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.program-overview-content {
+  text-align: center;
+}
+
+.program-presenter {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #667eea;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 15px;
+}
+
+.program-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #2d3748;
+  margin-bottom: 25px;
+}
+
+.program-description {
+  font-size: 1.2rem;
+  color: #4a5568;
+  line-height: 1.8;
+  max-width: 900px;
+  margin: 0 auto 50px;
+}
+
+.focus-areas {
+  text-align: left;
+  max-width: 800px;
+  margin: 0 auto;
+  background: #f7fafc;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.focus-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #2d3748;
+  margin-bottom: 20px;
+}
+
+.focus-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.focus-list li {
+  font-size: 1.1rem;
+  color: #4a5568;
+  padding: 12px 0;
+  padding-left: 30px;
+  position: relative;
+  line-height: 1.6;
+}
+
+.focus-list li::before {
+  content: "→";
+  position: absolute;
+  left: 0;
+  color: #667eea;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+@media (max-width: 768px) {
+  .program-overview {
+    padding: 60px 15px;
+  }
+
+  .program-title {
+    font-size: 2rem;
+  }
+
+  .program-description {
+    font-size: 1.1rem;
+  }
+
+  .focus-areas {
+    padding: 30px 20px;
+  }
+
+  .focus-title {
+    font-size: 1.3rem;
+  }
+
+  .focus-list li {
+    font-size: 1rem;
+    padding-left: 25px;
+  }
+}
+

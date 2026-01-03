@@ -1,0 +1,133 @@
+.enrollment {
+  padding: 100px 20px;
+  background: linear-gradient(135deg, #2d3748 0%, #1a202c 100%);
+  color: white;
+}
+
+.enrollment-title {
+  color: white;
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+.enrollment-subtitle {
+  font-size: 1.3rem;
+  text-align: center;
+  color: rgba(255, 255, 255, 0.9);
+  margin-bottom: 50px;
+}
+
+.enrollment-content {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.contact-info {
+  margin-bottom: 40px;
+  padding: 30px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.contact-label {
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+  opacity: 0.9;
+}
+
+.contact-number {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: white;
+  text-decoration: none;
+  display: block;
+  transition: color 0.3s ease;
+}
+
+.contact-number:hover {
+  color: #667eea;
+}
+
+.enrollment-buttons {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.btn-enroll {
+  background: #667eea;
+  color: white;
+  padding: 18px 45px;
+  font-size: 1.2rem;
+  font-weight: 700;
+  border-radius: 8px;
+  text-decoration: none;
+  display: inline-block;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+}
+
+.btn-enroll:hover {
+  background: #5568d3;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.5);
+}
+
+.btn-course-plan {
+  background: transparent;
+  color: white;
+  padding: 18px 45px;
+  font-size: 1.2rem;
+  font-weight: 700;
+  border: 2px solid white;
+  border-radius: 8px;
+  text-decoration: none;
+  display: inline-block;
+  transition: all 0.3s ease;
+}
+
+.btn-course-plan:hover {
+  background: white;
+  color: #2d3748;
+  transform: translateY(-3px);
+}
+
+@media (max-width: 768px) {
+  .enrollment {
+    padding: 80px 15px;
+  }
+
+  .enrollment-title {
+    font-size: 2.2rem;
+  }
+
+  .enrollment-subtitle {
+    font-size: 1.1rem;
+  }
+
+  .contact-info {
+    padding: 25px 20px;
+  }
+
+  .contact-number {
+    font-size: 1.5rem;
+  }
+
+  .enrollment-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .btn-enroll,
+  .btn-course-plan {
+    width: 100%;
+    max-width: 300px;
+    padding: 16px 35px;
+    font-size: 1.1rem;
+  }
+}
+
